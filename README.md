@@ -82,3 +82,5 @@ For more information about using Ruby on Heroku, see these Dev Center articles:
 - [Ruby articles on the Heroku Dev Center](https://devcenter.heroku.com/categories/ruby)
 
 <!-- Essai Quitus : ligne ajoutée pour déclencher un run. -->
+
+<!-- Essai Quitus : second commit (déclenchement run). -->
